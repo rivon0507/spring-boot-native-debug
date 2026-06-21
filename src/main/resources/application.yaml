@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: spring-boot-native-debug
+  jpa:
+    hibernate:
+      ddl-auto: create
