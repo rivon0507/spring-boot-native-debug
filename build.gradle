@@ -20,9 +20,13 @@ repositories {
 }
 
 graalvmNative {
+    agent {
+        defaultMode = 'standard'
+    }
     binaries {
         main {
             debug = true
+            buildArgs.add('-H:+UnlockExperimentalVMOptions')
         }
     }
 }
